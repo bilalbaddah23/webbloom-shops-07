@@ -1,0 +1,200 @@
+{
+  "name": "True Fashion",
+  "name_ar": "ترو فاشن",
+  "sells": "Women’s everyday clothing and outerwear",
+  "sells_ar": "ألبسة نسائية يومية ومعاطف",
+  "look": "clean",
+  "colors": {
+    "main": "#432d33",
+    "background": "#faf7f5"
+  },
+  "tagline": "Everyday outfits, from knits to coats",
+  "tagline_ar": "إطلالات يومية من الكنزة إلى المعطف",
+  "about": "True Fashion is a Beirut clothing shop that takes orders on WhatsApp. Its collection includes knitwear, trousers, dresses and outerwear.",
+  "about_ar": "ترو فاشن متجر ألبسة في بيروت يستقبل الطلبات عبر واتساب. تضمّ تشكيلته كنزات وبناطيل وفساتين ومعاطف.",
+  "city": "Beirut",
+  "city_ar": "بيروت",
+  "instagram": "true.fashion.online",
+  "whatsapp": "96178895476",
+  "phone": "+961 78 895 476",
+  "exchange": "Size exchanges only. No refunds.",
+  "exchange_ar": "التبديل متاح للقياس فقط. لا استرداد للمبلغ.",
+  "currency": "USD",
+  "research": {
+    "followers": 16779,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "Opened both bio links on the live Instagram profile. They lead to WhatsApp and the shop Facebook page. Exact-name, handle and phone web searches found no standalone site for this Beirut business.",
+    "domain_idea": "truefashionbeirut.com",
+    "personal_line": "The striped collared knit caught my eye in your winter collection.",
+    "missing": [
+      "Street address",
+      "Map",
+      "Hours",
+      "Delivery terms",
+      "Payment",
+      "Published prices",
+      "Published size and color lists for these items"
+    ]
+  },
+  "hero": "photos/hero.jpg",
+  "logo": "photos/logo.jpg",
+  "products": [
+    {
+      "id": "tie-waist-coat",
+      "name": "Wide-lapel tie-waist coat",
+      "name_ar": "معطف بياقة عريضة وربطة خصر",
+      "type": "Outerwear",
+      "type_ar": "معاطف وجاكيتات",
+      "price": 49,
+      "price_is_demo": true,
+      "text": "A coat with wide lapels and a matching belt tied at the waist.",
+      "text_ar": "معطف بياقة عريضة وحزام مطابق يُربط عند الخصر.",
+      "post": "https://www.instagram.com/p/DhnbpsCpaIp/",
+      "posted": "2026-12-31",
+      "photos": [
+        "photos/tie-waist-coat-1.jpg"
+      ]
+    },
+    {
+      "id": "long-pocket-cardigan",
+      "name": "Long pocket cardigan",
+      "name_ar": "كارديغان طويل بجيوب",
+      "type": "Knitwear",
+      "type_ar": "ألبسة محبوكة",
+      "price": 38,
+      "price_is_demo": true,
+      "text": "An open-front long knit cardigan with two curved patch pockets.",
+      "text_ar": "كارديغان طويل محبوك ومفتوح من الأمام مع جيبين بارزين بحواف مدوّرة.",
+      "post": "https://www.instagram.com/reel/DhiiJ1xtqpG/",
+      "posted": "2026-12-29",
+      "photos": [
+        "photos/long-pocket-cardigan-1.jpg"
+      ]
+    },
+    {
+      "id": "pleated-front-trousers",
+      "name": "Pleated-front wide-leg trousers",
+      "name_ar": "بنطلون واسع بثنيات أمامية",
+      "type": "Bottoms",
+      "type_ar": "بناطيل",
+      "price": 31,
+      "price_is_demo": true,
+      "text": "Wide-leg trousers with a defined waistband and pleats at the front.",
+      "text_ar": "بنطلون واسع بخصر محدّد وثنيات أمامية.",
+      "post": "https://www.instagram.com/reel/DhifY1cRPEf/",
+      "posted": "2026-12-29",
+      "photos": [
+        "photos/pleated-front-trousers-1.jpg"
+      ]
+    },
+    {
+      "id": "striped-collar-knit",
+      "name": "Striped collared knit top",
+      "name_ar": "بلوزة محبوكة مخططة بياقة",
+      "type": "Knitwear",
+      "type_ar": "ألبسة محبوكة",
+      "price": 28,
+      "price_is_demo": true,
+      "text": "A knit top with wide horizontal stripes, a collar and a short button placket.",
+      "text_ar": "بلوزة محبوكة بخطوط أفقية عريضة وياقة وأزرار قصيرة عند الرقبة.",
+      "post": "https://www.instagram.com/reel/DhiSefPBExS/",
+      "posted": "2026-12-29",
+      "photos": [
+        "photos/striped-collar-knit-1.jpg"
+      ]
+    },
+    {
+      "id": "decorative-zip-set",
+      "name": "Decorative zip-front set",
+      "name_ar": "طقم بسحّاب أمامي وأشرطة للزينة",
+      "type": "Sets",
+      "type_ar": "أطقم",
+      "price": 43,
+      "price_is_demo": true,
+      "text": "A coordinated set with an elastic-hem zip jacket and decorative bands across the chest.",
+      "text_ar": "طقم متناسق مع جاكيت بسحّاب وحافة مطاطية وأشرطة للزينة عند الصدر.",
+      "post": "https://www.instagram.com/reel/DhgEyQahShO/",
+      "posted": "2026-12-28",
+      "photos": [
+        "photos/decorative-zip-set-1.jpg"
+      ]
+    },
+    {
+      "id": "textured-crew-neck-knit",
+      "name": "Textured crew-neck knit",
+      "name_ar": "كنزة محبوكة بنسيج بارز وياقة مدوّرة",
+      "type": "Knitwear",
+      "type_ar": "ألبسة محبوكة",
+      "price": 25,
+      "price_is_demo": true,
+      "text": "A long-sleeve knit with a rounded neckline and a textured finish.",
+      "text_ar": "كنزة بأكمام طويلة وياقة مدوّرة ونسيج بارز.",
+      "post": "https://www.instagram.com/reel/DhfFKsxBIFl/",
+      "posted": "2026-12-28",
+      "photos": [
+        "photos/textured-crew-neck-knit-1.jpg"
+      ]
+    },
+    {
+      "id": "speckled-wide-culottes",
+      "name": "Speckled wide-leg culottes",
+      "name_ar": "بنطلون كولوت واسع بنقاط خفيفة",
+      "type": "Bottoms",
+      "type_ar": "بناطيل",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "Wide cropped trousers with a fine dotted pattern and a structured waistband.",
+      "text_ar": "بنطلون قصير واسع بنقشة نقاط خفيفة وحزام خصر محدّد.",
+      "post": "https://www.instagram.com/reel/Dhcl-40s-db/",
+      "photos": [
+        "photos/speckled-wide-culottes-1.jpg"
+      ]
+    },
+    {
+      "id": "contrast-sleeve-zip-jacket",
+      "name": "Contrast-sleeve zip jacket",
+      "name_ar": "جاكيت بسحّاب وتفصيل بلون متباين على الأكمام",
+      "type": "Outerwear",
+      "type_ar": "معاطف وجاكيتات",
+      "price": 39,
+      "price_is_demo": true,
+      "text": "A zip-front jacket with contrasting lines along the sleeves and a gathered hem.",
+      "text_ar": "جاكيت بسحّاب أمامي وخطوط بلون متباين على الأكمام وحافة مجمّعة.",
+      "post": "https://www.instagram.com/reel/DhTFMsBBqqO/",
+      "photos": [
+        "photos/contrast-sleeve-zip-jacket-1.jpg"
+      ]
+    },
+    {
+      "id": "ribbed-button-cuff-knit",
+      "name": "Ribbed button-cuff knit",
+      "name_ar": "كنزة مضلّعة بأزرار عند الأساور",
+      "type": "Knitwear",
+      "type_ar": "ألبسة محبوكة",
+      "price": 26,
+      "price_is_demo": true,
+      "text": "A ribbed crew-neck knit with contrasting panels and buttons near the cuffs.",
+      "text_ar": "كنزة مضلّعة بياقة مدوّرة وأجزاء بلون متباين وأزرار قرب الأساور.",
+      "post": "https://www.instagram.com/reel/DhQfUPmohY5/",
+      "photos": [
+        "photos/ribbed-button-cuff-knit-1.jpg"
+      ]
+    },
+    {
+      "id": "pleated-tie-waist-dress",
+      "name": "Pleated tie-waist knit dress",
+      "name_ar": "فستان محبوك بربطة خصر وثنيات",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 38,
+      "price_is_demo": true,
+      "text": "A long knit dress with a waist tie and a pleated skirt.",
+      "text_ar": "فستان طويل محبوك بربطة عند الخصر وتنورة بثنيات.",
+      "post": "https://www.instagram.com/reel/DhNayxXJS5c/",
+      "photos": [
+        "photos/pleated-tie-waist-dress-1.jpg"
+      ]
+    }
+  ]
+}
