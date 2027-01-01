@@ -34,11 +34,11 @@
       "Delivery terms",
       "Payment",
       "Published prices",
-      "Published size and color lists for these items"
+      "Published size and color lists for these items",
+      "Logo: the profile picture is a Christmas version"
     ]
   },
   "hero": "photos/hero.jpg",
-  "logo": "photos/logo.jpg",
   "products": [
     {
       "id": "tie-waist-coat",
@@ -122,14 +122,14 @@
     },
     {
       "id": "textured-crew-neck-knit",
-      "name": "Textured crew-neck knit",
-      "name_ar": "كنزة محبوكة بنسيج بارز وياقة مدوّرة",
+      "name": "Fluffy pink flower sweater",
+      "name_ar": "كنزة زهرية بوبر ناعم وزهور",
       "type": "Knitwear",
       "type_ar": "ألبسة محبوكة",
       "price": 25,
       "price_is_demo": true,
-      "text": "A long-sleeve knit with a rounded neckline and a textured finish.",
-      "text_ar": "كنزة بأكمام طويلة وياقة مدوّرة ونسيج بارز.",
+      "text": "A soft, fluffy pink sweater with a round neck, sheer flowers and small pearl beads.",
+      "text_ar": "كنزة زهرية بوبر طويل ناعم وياقة مدوّرة، مع زهور شفافة وحبّات لؤلؤية صغيرة.",
       "post": "https://www.instagram.com/reel/DhfFKsxBIFl/",
       "posted": "2026-12-28",
       "photos": [
@@ -168,14 +168,14 @@
     },
     {
       "id": "ribbed-button-cuff-knit",
-      "name": "Ribbed button-cuff knit",
-      "name_ar": "كنزة مضلّعة بأزرار عند الأساور",
+      "name": "Burgundy ribbed sweater",
+      "name_ar": "كنزة خمريّة مضلّعة",
       "type": "Knitwear",
       "type_ar": "ألبسة محبوكة",
       "price": 26,
       "price_is_demo": true,
-      "text": "A ribbed crew-neck knit with contrasting panels and buttons near the cuffs.",
-      "text_ar": "كنزة مضلّعة بياقة مدوّرة وأجزاء بلون متباين وأزرار قرب الأساور.",
+      "text": "A long ribbed sweater with a round neck and gold-coloured buttons at the cuffs.",
+      "text_ar": "كنزة طويلة مضلّعة بياقة مدوّرة وأزرار ذهبية اللون عند الأساور.",
       "post": "https://www.instagram.com/reel/DhQfUPmohY5/",
       "photos": [
         "photos/ribbed-button-cuff-knit-1.jpg"
