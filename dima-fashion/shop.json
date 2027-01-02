@@ -1,0 +1,163 @@
+{
+  "name": "Dima Fashion",
+  "name_ar": "ديما فاشن",
+  "sells": "Women’s clothing",
+  "sells_ar": "ملابس نسائية",
+  "look": "clean",
+  "colors": {
+    "main": "#292629",
+    "background": "#faf8f8"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Everyday outfits and layers",
+  "tagline_ar": "أطقم وطبقات للبس اليومي",
+  "about": "Dima Fashion is a clothing shop in Harouf, Nabatieh. Its collection includes outfits, tops and jackets.",
+  "about_ar": "ديما فاشن متجر ألبسة في حاروف، النبطية. تضم تشكيلته أطقم وبلوزات وجاكيتات.",
+  "city": "Nabatieh",
+  "city_ar": "النبطية",
+  "address": "Harouf, Nabatieh",
+  "address_ar": "حاروف، النبطية",
+  "instagram": "dima_fashionn",
+  "phone": "+961 71 555 748",
+  "delivery": "Delivery available across Lebanon",
+  "delivery_ar": "التوصيل متاح إلى جميع المناطق اللبنانية",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "cream-top-and-jeans",
+      "name": "Cream top and jeans",
+      "name_ar": "كنزة كريمية وجينز",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 35,
+      "price_is_demo": true,
+      "text": "A cream top layered over a pink shirt with blue jeans.",
+      "text_ar": "كنزة كريمية فوق قميص وردي مع جينز أزرق.",
+      "photos": [
+        "photos/cream-top-and-jeans.jpg"
+      ],
+      "post": "https://www.instagram.com/dima_fashionn/reel/Dhh5-2VI9jg/"
+    },
+    {
+      "id": "grey-long-jacket",
+      "name": "Grey long jacket",
+      "name_ar": "جاكيت رمادي طويل",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A grey long jacket with a front closure.",
+      "text_ar": "جاكيت رمادي طويل بإغلاق أمامي.",
+      "photos": [
+        "photos/grey-long-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/dima_fashionn/reel/Dhc_AloI8Rl/"
+    },
+    {
+      "id": "purple-hooded-set",
+      "name": "Purple hooded set",
+      "name_ar": "طقم بنفسجي بغطاء رأس",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 38,
+      "price_is_demo": true,
+      "text": "A purple hooded top with matching trousers.",
+      "text_ar": "كنزة بنفسجية بغطاء رأس مع بنطال مطابق.",
+      "photos": [
+        "photos/purple-hooded-set.jpg"
+      ],
+      "post": "https://www.instagram.com/dima_fashionn/reel/DhK7oRvonje/"
+    },
+    {
+      "id": "burgundy-long-dress",
+      "name": "Burgundy long dress",
+      "name_ar": "فستان عنابي طويل",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 35,
+      "price_is_demo": true,
+      "text": "A burgundy long-sleeved dress.",
+      "text_ar": "فستان عنابي بأكمام طويلة.",
+      "photos": [
+        "photos/burgundy-long-dress.jpg"
+      ],
+      "post": "https://www.instagram.com/dima_fashionn/reel/DhdeHdzArKq/"
+    },
+    {
+      "id": "brown-belted-outfit",
+      "name": "Brown belted outfit",
+      "name_ar": "طقم بني بحزام",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 38,
+      "price_is_demo": true,
+      "text": "A brown outfit with a decorated waist belt.",
+      "text_ar": "طقم بني مع حزام مزخرف عند الخصر.",
+      "photos": [
+        "photos/brown-belted-outfit.jpg"
+      ],
+      "post": "https://www.instagram.com/dima_fashionn/reel/Dhflv-JABsM/"
+    },
+    {
+      "id": "blue-belted-top",
+      "name": "Blue belted top",
+      "name_ar": "قطعة زرقاء بحزام",
+      "type": "Tops",
+      "type_ar": "بلوزات",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "A blue long-sleeved top with a waist belt.",
+      "text_ar": "قطعة زرقاء بأكمام طويلة وحزام عند الخصر.",
+      "photos": [
+        "photos/blue-belted-top.jpg"
+      ],
+      "post": "https://www.instagram.com/dima_fashionn/reel/DhBWhRnoerr/"
+    },
+    {
+      "id": "cream-textured-top",
+      "name": "Cream textured top",
+      "name_ar": "كنزة كريمية بملمس واضح",
+      "type": "Tops",
+      "type_ar": "بلوزات",
+      "price": 25,
+      "price_is_demo": true,
+      "text": "A cream top with long sleeves.",
+      "text_ar": "كنزة كريمية بأكمام طويلة.",
+      "photos": [
+        "photos/cream-textured-top.jpg"
+      ],
+      "post": "https://www.instagram.com/dima_fashionn/reel/DhLW9YhI47M/"
+    },
+    {
+      "id": "white-fuzzy-jacket",
+      "name": "White textured jacket",
+      "name_ar": "جاكيت أبيض بملمس ناعم",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 45,
+      "price_is_demo": true,
+      "text": "A white jacket with a wide collar.",
+      "text_ar": "جاكيت أبيض بياقة عريضة.",
+      "photos": [
+        "photos/white-fuzzy-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/dima_fashionn/reel/DhVNp30I9rC/"
+    }
+  ],
+  "research": {
+    "followers": 20500,
+    "checked_on": "2027-01-02",
+    "no_website_check": "No website in Instagram bio; search found no standalone website.",
+    "domain_idea": "dimafashionharouf.com",
+    "personal_line": "The cream top layered over pink in your recent outfits caught my eye.",
+    "missing": [
+      "map",
+      "opening hours",
+      "WhatsApp confirmation",
+      "delivery fee",
+      "payment",
+      "exchange"
+    ]
+  }
+}
