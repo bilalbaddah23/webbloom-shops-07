@@ -1,0 +1,176 @@
+{
+  "name": "Srour VIP Boutique",
+  "name_ar": "بوتيك سرور في آي بي",
+  "sells": "Women’s clothing",
+  "sells_ar": "ملابس نسائية",
+  "look": "clean",
+  "colors": {
+    "main": "#2c2929",
+    "background": "#faf9f8"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Outfits for everyday wear",
+  "tagline_ar": "إطلالات للبس اليومي",
+  "about": "Srour VIP Boutique has locations in Tyre and Saida. Its collection includes coats, jackets and outfits.",
+  "about_ar": "لبوتيك سرور في آي بي فروع في صور وصيدا. تضم تشكيلته معاطف وجاكيتات وأطقم.",
+  "city": "Tyre",
+  "city_ar": "صور",
+  "address": "Center Karaz, Old Hesbe Street",
+  "address_ar": "سنتر كرز، شارع الحسبة القديمة",
+  "map": "https://maps.app.goo.gl/Mp41wJNEvBy9JEKM7",
+  "instagram": "srourvipboutique",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "light-long-coat",
+      "name": "Light long coat",
+      "name_ar": "معطف فاتح طويل",
+      "type": "Coats",
+      "type_ar": "معاطف",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A light long coat with a collar.",
+      "text_ar": "معطف فاتح طويل مع ياقة.",
+      "photos": [
+        "photos/light-long-coat.jpg"
+      ],
+      "post": "https://www.instagram.com/srourvipboutique/p/DgdbWCRjZzZ/"
+    },
+    {
+      "id": "light-jacket-dark-collar",
+      "name": "Light jacket with dark collar",
+      "name_ar": "جاكيت فاتح بياقة داكنة",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 35,
+      "price_is_demo": true,
+      "text": "A light jacket with a dark textured collar.",
+      "text_ar": "جاكيت فاتح مع ياقة داكنة بملمس واضح.",
+      "photos": [
+        "photos/light-jacket-dark-collar.jpg"
+      ],
+      "post": "https://www.instagram.com/srourvipboutique/reel/DgkLewWxAC0/"
+    },
+    {
+      "id": "patterned-cardigan",
+      "name": "Patterned cardigan",
+      "name_ar": "كارديغان منقوش",
+      "type": "Knitwear",
+      "type_ar": "كنزات",
+      "price": 22,
+      "price_is_demo": false,
+      "text": "A light cardigan with a blue pattern.",
+      "text_ar": "كارديغان فاتح بنقشة زرقاء.",
+      "photos": [
+        "photos/patterned-cardigan.jpg"
+      ],
+      "post": "https://www.instagram.com/srourvipboutique/reel/DgYKwfjNGKW/"
+    },
+    {
+      "id": "brown-belted-coat",
+      "name": "Brown belted coat",
+      "name_ar": "معطف بني بحزام",
+      "type": "Coats",
+      "type_ar": "معاطف",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A long brown coat with a waist belt.",
+      "text_ar": "معطف بني طويل بحزام عند الخصر.",
+      "photos": [
+        "photos/brown-belted-coat.jpg"
+      ],
+      "post": "https://www.instagram.com/srourvipboutique/p/DgdbLdMjf3r/"
+    },
+    {
+      "id": "beige-long-coat",
+      "name": "Beige long coat",
+      "name_ar": "معطف بيج طويل",
+      "type": "Coats",
+      "type_ar": "معاطف",
+      "price": 25,
+      "price_is_demo": false,
+      "text": "A beige long coat with a collar.",
+      "text_ar": "معطف بيج طويل مع ياقة.",
+      "photos": [
+        "photos/beige-long-coat.jpg"
+      ],
+      "post": "https://www.instagram.com/srourvipboutique/reel/DgdcFzAR_2q/"
+    },
+    {
+      "id": "black-vest",
+      "name": "Black vest",
+      "name_ar": "صديري أسود",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "A black vest with a wide collar.",
+      "text_ar": "صديري أسود بياقة عريضة.",
+      "photos": [
+        "photos/black-vest.jpg"
+      ],
+      "post": "https://www.instagram.com/srourvipboutique/reel/DgXWY_vtdoQ/"
+    },
+    {
+      "id": "checked-jacket",
+      "name": "Checked jacket",
+      "name_ar": "جاكيت مربعات",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 32,
+      "price_is_demo": true,
+      "text": "A checked jacket with long sleeves.",
+      "text_ar": "جاكيت بنقشة المربعات وأكمام طويلة.",
+      "photos": [
+        "photos/checked-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/srourvipboutique/reel/DgkIv4KNDZT/"
+    },
+    {
+      "id": "brown-tailored-outfit",
+      "name": "Brown tailored outfit",
+      "name_ar": "طقم بني رسمي",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 45,
+      "price_is_demo": true,
+      "text": "A brown jacket with matching trousers.",
+      "text_ar": "جاكيت بني مع بنطال مطابق.",
+      "photos": [
+        "photos/brown-tailored-outfit.jpg"
+      ],
+      "post": "https://www.instagram.com/srourvipboutique/reel/DgX3rjYN6R-/"
+    },
+    {
+      "id": "black-textured-coat",
+      "name": "Black textured coat",
+      "name_ar": "معطف أسود بملمس واضح",
+      "type": "Coats",
+      "type_ar": "معاطف",
+      "price": 45,
+      "price_is_demo": true,
+      "text": "A black textured coat with a wide collar.",
+      "text_ar": "معطف أسود بملمس واضح وياقة عريضة.",
+      "photos": [
+        "photos/black-textured-coat.jpg"
+      ],
+      "post": "https://www.instagram.com/srourvipboutique/reel/DgatPBjxzxI/"
+    }
+  ],
+  "research": {
+    "followers": 57800,
+    "checked_on": "2027-01-02",
+    "no_website_check": "Bio links to Maps; search found no standalone website.",
+    "domain_idea": "srourvipboutique.com",
+    "personal_line": "The light long coat from your recent collection caught my eye.",
+    "missing": [
+      "phone",
+      "WhatsApp",
+      "opening hours",
+      "delivery",
+      "payment",
+      "exchange"
+    ]
+  }
+}
