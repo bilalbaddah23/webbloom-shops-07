@@ -1,0 +1,176 @@
+{
+  "name": "Hamra 1966",
+  "name_ar": "الحمرا ١٩٦٦",
+  "sells": "Women’s clothing and dresses",
+  "sells_ar": "ملابس وفساتين نسائية",
+  "look": "clean",
+  "colors": {
+    "main": "#473038",
+    "background": "#faf8f8"
+  },
+  "hero": "photos/hero.jpg",
+  "tagline": "Dresses and everyday outfits",
+  "tagline_ar": "فساتين وأطقم يومية",
+  "about": "Hamra 1966 is a clothing shop in Beirut. Its collection includes dresses, outfits and jackets.",
+  "about_ar": "الحمرا ١٩٦٦ متجر ألبسة في بيروت. تضم تشكيلته فساتين وأطقم وجاكيتات.",
+  "city": "Beirut",
+  "city_ar": "بيروت",
+  "address": "Hamra commercial district",
+  "address_ar": "سوق الحمراء التجاري",
+  "map": "https://maps.app.goo.gl/zaHAdAhrXLSTdzvg6",
+  "instagram": "hamra_1966",
+  "phone": "+961 1 346 390",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "burgundy-casual-set",
+      "name": "Burgundy casual set",
+      "name_ar": "طقم عنابي يومي",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A burgundy long-sleeved top with matching trousers.",
+      "text_ar": "كنزة عنابية بأكمام طويلة مع بنطال مطابق.",
+      "photos": [
+        "photos/burgundy-casual-set.jpg"
+      ],
+      "post": "https://www.instagram.com/hamra_1966/reel/Dg7TDQfN6qU/"
+    },
+    {
+      "id": "cream-casual-set",
+      "name": "Cream casual set",
+      "name_ar": "طقم كريمي يومي",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A cream long top with matching trousers.",
+      "text_ar": "قطعة كريمية طويلة مع بنطال مطابق.",
+      "photos": [
+        "photos/cream-casual-set.jpg"
+      ],
+      "post": "https://www.instagram.com/hamra_1966/reel/Dg7TJ49NOU7/"
+    },
+    {
+      "id": "dark-textured-jacket",
+      "name": "Dark textured jacket",
+      "name_ar": "جاكيت داكن بملمس واضح",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 55,
+      "price_is_demo": true,
+      "text": "A dark textured jacket with a collar.",
+      "text_ar": "جاكيت داكن بملمس واضح وياقة.",
+      "photos": [
+        "photos/dark-textured-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/hamra_1966/reel/Dg2SCJ1t3u7/"
+    },
+    {
+      "id": "black-long-sleeved-top",
+      "name": "Black long-sleeved top",
+      "name_ar": "بلوزة سوداء بأكمام طويلة",
+      "type": "Tops",
+      "type_ar": "بلوزات",
+      "price": 22,
+      "price_is_demo": true,
+      "text": "A black long-sleeved top.",
+      "text_ar": "بلوزة سوداء بأكمام طويلة.",
+      "photos": [
+        "photos/black-long-sleeved-top.jpg"
+      ],
+      "post": "https://www.instagram.com/hamra_1966/reel/Dg7ZVt2t_64/"
+    },
+    {
+      "id": "white-textured-jacket",
+      "name": "White textured jacket",
+      "name_ar": "جاكيت أبيض بملمس واضح",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 65,
+      "price_is_demo": true,
+      "text": "A white textured jacket worn over a black outfit.",
+      "text_ar": "جاكيت أبيض بملمس واضح فوق طقم أسود.",
+      "photos": [
+        "photos/white-textured-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/hamra_1966/reel/Dg-J_NxtiJT/"
+    },
+    {
+      "id": "green-long-top",
+      "name": "Green long top",
+      "name_ar": "بلوزة خضراء طويلة",
+      "type": "Tops",
+      "type_ar": "بلوزات",
+      "price": 35,
+      "price_is_demo": true,
+      "text": "A green long-sleeved top with decorative details.",
+      "text_ar": "بلوزة خضراء بأكمام طويلة وتفاصيل مزخرفة.",
+      "photos": [
+        "photos/green-long-top.jpg"
+      ],
+      "post": "https://www.instagram.com/hamra_1966/reel/Dg7Qz_wRICP/"
+    },
+    {
+      "id": "burgundy-evening-dress",
+      "name": "Burgundy evening dress",
+      "name_ar": "فستان سهرة عنابي",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 100,
+      "price_is_demo": true,
+      "text": "A long burgundy dress with draped sleeves.",
+      "text_ar": "فستان عنابي طويل بأكمام منسدلة.",
+      "photos": [
+        "photos/burgundy-evening-dress.jpg"
+      ],
+      "post": "https://www.instagram.com/hamra_1966/reel/DfjOUOVxda_/"
+    },
+    {
+      "id": "burgundy-textured-jacket",
+      "name": "Burgundy textured jacket",
+      "name_ar": "جاكيت عنابي بملمس واضح",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 60,
+      "price_is_demo": true,
+      "text": "A burgundy textured jacket with long sleeves.",
+      "text_ar": "جاكيت عنابي بملمس واضح وأكمام طويلة.",
+      "photos": [
+        "photos/burgundy-textured-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/hamra_1966/reel/Dg7S4rltDy5/"
+    },
+    {
+      "id": "pale-blue-formal-dress",
+      "name": "Pale blue formal dress",
+      "name_ar": "فستان رسمي أزرق فاتح",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 110,
+      "price_is_demo": true,
+      "text": "A pale blue long dress with decorative details.",
+      "text_ar": "فستان أزرق فاتح طويل مع تفاصيل مزخرفة.",
+      "photos": [
+        "photos/pale-blue-formal-dress.jpg"
+      ],
+      "post": "https://www.instagram.com/hamra_1966/reel/Dfz0eDFxhU0/"
+    }
+  ],
+  "research": {
+    "followers": 10300,
+    "checked_on": "2027-01-02",
+    "no_website_check": "Bio links to Maps; search found no standalone website.",
+    "domain_idea": "hamra1966.com",
+    "personal_line": "The burgundy evening dress in your collection caught my eye.",
+    "missing": [
+      "opening hours",
+      "WhatsApp",
+      "delivery",
+      "payment",
+      "exchange",
+      "logo"
+    ]
+  }
+}
