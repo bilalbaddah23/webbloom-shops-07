@@ -1,0 +1,161 @@
+{
+  "name": "Les Petits",
+  "name_ar": "لي بيتي",
+  "sells": "Children’s clothing and accessories",
+  "sells_ar": "ملابس وإكسسوارات للأطفال",
+  "look": "soft",
+  "colors": {
+    "main": "#685052",
+    "background": "#fffafa"
+  },
+  "hero": "photos/hero.jpg",
+  "tagline": "Everyday pieces for kids",
+  "tagline_ar": "قطع يومية للأطفال",
+  "about": "Les Petits is an online children’s clothing shop based in Lebanon. It takes orders through Instagram and WhatsApp.",
+  "about_ar": "لي بيتي متجر إلكتروني لملابس الأطفال في لبنان. يستقبل الطلبات عبر إنستغرام وواتساب.",
+  "instagram": "lespetits.lb",
+  "whatsapp": "96170596310",
+  "phone": "+961 70 596 310",
+  "delivery": "Delivery available across Lebanon",
+  "delivery_ar": "التوصيل متاح إلى جميع المناطق اللبنانية",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "cream-football-sweatshirt",
+      "name": "Cream football sweatshirt",
+      "name_ar": "كنزة كريمية بنقشة كرة القدم",
+      "type": "Sweatshirts",
+      "type_ar": "كنزات",
+      "price": 20,
+      "price_is_demo": true,
+      "text": "A cream long-sleeved sweatshirt with a football print.",
+      "text_ar": "كنزة كريمية بأكمام طويلة ونقشة كرة القدم.",
+      "photos": [
+        "photos/cream-football-sweatshirt.jpg"
+      ],
+      "post": "https://www.instagram.com/lespetits.lb/p/DfkFwE5qrZT/"
+    },
+    {
+      "id": "white-paradise-sweatshirt",
+      "name": "White printed sweatshirt",
+      "name_ar": "كنزة بيضاء منقوشة",
+      "type": "Sweatshirts",
+      "type_ar": "كنزات",
+      "price": 18,
+      "price_is_demo": true,
+      "text": "A white long-sleeved sweatshirt with a front print.",
+      "text_ar": "كنزة بيضاء بأكمام طويلة ونقشة أمامية.",
+      "photos": [
+        "photos/white-paradise-sweatshirt.jpg"
+      ],
+      "post": "https://www.instagram.com/lespetits.lb/p/DgaWuGei_3e/"
+    },
+    {
+      "id": "mint-car-sweatshirt",
+      "name": "Mint car sweatshirt",
+      "name_ar": "كنزة بلون النعناع ونقشة سيارة",
+      "type": "Sweatshirts",
+      "type_ar": "كنزات",
+      "price": 18,
+      "price_is_demo": true,
+      "text": "A mint sweatshirt with a car print.",
+      "text_ar": "كنزة بلون النعناع مع نقشة سيارة.",
+      "photos": [
+        "photos/mint-car-sweatshirt.jpg"
+      ],
+      "post": "https://www.instagram.com/lespetits.lb/p/DdwZPXiINAD/"
+    },
+    {
+      "id": "dark-grey-sweatshirt",
+      "name": "Dark grey sweatshirt",
+      "name_ar": "كنزة رمادية داكنة",
+      "type": "Sweatshirts",
+      "type_ar": "كنزات",
+      "price": 18,
+      "price_is_demo": true,
+      "text": "A dark grey long-sleeved printed sweatshirt.",
+      "text_ar": "كنزة رمادية داكنة منقوشة بأكمام طويلة.",
+      "photos": [
+        "photos/dark-grey-sweatshirt.jpg"
+      ],
+      "post": "https://www.instagram.com/lespetits.lb/p/DfkFpQ_K7QB/"
+    },
+    {
+      "id": "blue-cartoon-sweatshirt",
+      "name": "Blue cartoon sweatshirt",
+      "name_ar": "كنزة زرقاء برسمة كرتونية",
+      "type": "Sweatshirts",
+      "type_ar": "كنزات",
+      "price": 18,
+      "price_is_demo": true,
+      "text": "A blue long-sleeved sweatshirt with a character print.",
+      "text_ar": "كنزة زرقاء بأكمام طويلة ورسمة كرتونية.",
+      "photos": [
+        "photos/blue-cartoon-sweatshirt.jpg"
+      ],
+      "post": "https://www.instagram.com/lespetits.lb/p/Dd6kw_riMI_/"
+    },
+    {
+      "id": "white-pink-print-sweatshirt",
+      "name": "White sweatshirt with pink print",
+      "name_ar": "كنزة بيضاء بنقشة وردية",
+      "type": "Sweatshirts",
+      "type_ar": "كنزات",
+      "price": 18,
+      "price_is_demo": true,
+      "text": "A white sweatshirt with a pink front print.",
+      "text_ar": "كنزة بيضاء مع نقشة وردية أمامية.",
+      "photos": [
+        "photos/white-pink-print-sweatshirt.jpg"
+      ],
+      "post": "https://www.instagram.com/lespetits.lb/p/DeMiNYuiS8b/"
+    },
+    {
+      "id": "white-graphic-sweatshirt",
+      "name": "White graphic sweatshirt",
+      "name_ar": "كنزة بيضاء برسمة",
+      "type": "Sweatshirts",
+      "type_ar": "كنزات",
+      "price": 18,
+      "price_is_demo": true,
+      "text": "A white long-sleeved sweatshirt with a graphic print.",
+      "text_ar": "كنزة بيضاء بأكمام طويلة ورسمة أمامية.",
+      "photos": [
+        "photos/white-graphic-sweatshirt.jpg"
+      ],
+      "post": "https://www.instagram.com/lespetits.lb/p/Dd6k3UHCSpp/"
+    },
+    {
+      "id": "pink-print-sweatshirt",
+      "name": "Pink printed sweatshirt",
+      "name_ar": "كنزة وردية منقوشة",
+      "type": "Sweatshirts",
+      "type_ar": "كنزات",
+      "price": 18,
+      "price_is_demo": true,
+      "text": "A pink long-sleeved sweatshirt with a front print.",
+      "text_ar": "كنزة وردية بأكمام طويلة ونقشة أمامية.",
+      "photos": [
+        "photos/pink-print-sweatshirt.jpg"
+      ],
+      "post": "https://www.instagram.com/lespetits.lb/p/DeMgydfiQob/"
+    }
+  ],
+  "research": {
+    "followers": 20100,
+    "checked_on": "2027-01-02",
+    "no_website_check": "No bio website; search found no standalone website.",
+    "domain_idea": "lespetitslebanon.com",
+    "personal_line": "The cream football sweatshirt in your collection caught my eye.",
+    "missing": [
+      "city",
+      "street address",
+      "map",
+      "opening hours",
+      "delivery fee",
+      "payment",
+      "exchange",
+      "logo"
+    ]
+  }
+}
