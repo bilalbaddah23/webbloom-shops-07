@@ -1,0 +1,178 @@
+{
+  "name": "Poliano",
+  "name_ar": "بوليانو",
+  "sells": "Women’s clothing",
+  "sells_ar": "ملابس نسائية",
+  "look": "clean",
+  "colors": {
+    "main": "#493c35",
+    "background": "#faf9f7"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Outfits for everyday wear",
+  "tagline_ar": "إطلالات للبس اليومي",
+  "about": "Poliano is a clothing shop in Tyre. Its collection includes outfits and outerwear.",
+  "about_ar": "بوليانو متجر ألبسة في صور. تضم تشكيلته أطقم وملابس خارجية.",
+  "city": "Tyre",
+  "city_ar": "صور",
+  "address": "El-Housh, facing Karaz Center",
+  "address_ar": "الحوش، مقابل سنتر كرز",
+  "instagram": "_poliano",
+  "phone": "+961 70 503 020",
+  "delivery": "Doorstep delivery available",
+  "delivery_ar": "التوصيل إلى باب المنزل متاح",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "olive-layered-outfit",
+      "name": "Olive layered outfit",
+      "name_ar": "طقم بطبقات زيتونية",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 35,
+      "price_is_demo": true,
+      "text": "Olive outer layer over a dark outfit.",
+      "text_ar": "قطعة خارجية زيتونية فوق طقم داكن.",
+      "photos": [
+        "photos/olive-layered-outfit.jpg"
+      ],
+      "post": "https://www.instagram.com/_poliano/reel/DhiZ0Z9gHBO/"
+    },
+    {
+      "id": "patterned-belted-vest",
+      "name": "Patterned belted vest",
+      "name_ar": "صديري منقوش مع حزام",
+      "type": "Outerwear",
+      "type_ar": "ملابس خارجية",
+      "price": 35,
+      "price_is_demo": true,
+      "text": "A patterned vest with a dark waist belt.",
+      "text_ar": "صديري منقوش مع حزام داكن عند الخصر.",
+      "photos": [
+        "photos/patterned-belted-vest.jpg"
+      ],
+      "post": "https://www.instagram.com/_poliano/reel/Dhinll3gAyf/"
+    },
+    {
+      "id": "charcoal-long-outfit",
+      "name": "Charcoal long outfit",
+      "name_ar": "طقم طويل فحمي",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 38,
+      "price_is_demo": true,
+      "text": "A long charcoal outfit with a buttoned top.",
+      "text_ar": "طقم فحمي طويل مع قطعة علوية بأزرار.",
+      "photos": [
+        "photos/charcoal-long-outfit.jpg"
+      ],
+      "post": "https://www.instagram.com/_poliano/reel/DhaqnNVOyhf/"
+    },
+    {
+      "id": "floral-top",
+      "name": "Floral top",
+      "name_ar": "بلوزة مزهرة",
+      "type": "Tops",
+      "type_ar": "بلوزات",
+      "price": 22,
+      "price_is_demo": true,
+      "text": "A light floral top with long sleeves.",
+      "text_ar": "بلوزة فاتحة مزهرة بأكمام طويلة.",
+      "photos": [
+        "photos/floral-top.jpg"
+      ],
+      "post": "https://www.instagram.com/_poliano/reel/DhgJpORgpqU/"
+    },
+    {
+      "id": "burgundy-long-coat",
+      "name": "Burgundy long coat",
+      "name_ar": "معطف طويل عنابي",
+      "type": "Outerwear",
+      "type_ar": "ملابس خارجية",
+      "price": 45,
+      "price_is_demo": true,
+      "text": "A long burgundy coat with a front closure.",
+      "text_ar": "معطف عنابي طويل بإغلاق أمامي.",
+      "photos": [
+        "photos/burgundy-long-coat.jpg"
+      ],
+      "post": "https://www.instagram.com/_poliano/reel/DhqV42wAaHb/"
+    },
+    {
+      "id": "burgundy-tracksuit",
+      "name": "Burgundy tracksuit",
+      "name_ar": "طقم رياضي عنابي",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 32,
+      "price_is_demo": true,
+      "text": "A burgundy hooded top with matching trousers.",
+      "text_ar": "كنزة عنابية بغطاء رأس مع بنطال مطابق.",
+      "photos": [
+        "photos/burgundy-tracksuit.jpg"
+      ],
+      "post": "https://www.instagram.com/_poliano/reel/DhgCvOIg2pu/"
+    },
+    {
+      "id": "dark-belted-jacket",
+      "name": "Dark belted jacket",
+      "name_ar": "جاكيت داكن بحزام",
+      "type": "Outerwear",
+      "type_ar": "ملابس خارجية",
+      "price": 38,
+      "price_is_demo": true,
+      "text": "A dark jacket with a waist belt.",
+      "text_ar": "جاكيت داكن بحزام عند الخصر.",
+      "photos": [
+        "photos/dark-belted-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/_poliano/reel/Dhqc2d4gVe-/"
+    },
+    {
+      "id": "grey-belted-coat",
+      "name": "Grey belted coat",
+      "name_ar": "معطف رمادي بحزام",
+      "type": "Outerwear",
+      "type_ar": "ملابس خارجية",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A grey textured coat with a waist belt.",
+      "text_ar": "معطف رمادي بملمس واضح وحزام عند الخصر.",
+      "photos": [
+        "photos/grey-belted-coat.jpg"
+      ],
+      "post": "https://www.instagram.com/_poliano/reel/DhigoYeA3Pj/"
+    },
+    {
+      "id": "brown-textured-jacket",
+      "name": "Brown textured jacket",
+      "name_ar": "جاكيت بني بملمس واضح",
+      "type": "Outerwear",
+      "type_ar": "ملابس خارجية",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A brown textured jacket with long sleeves.",
+      "text_ar": "جاكيت بني بملمس واضح وأكمام طويلة.",
+      "photos": [
+        "photos/brown-textured-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/_poliano/reel/DhgRctTO6hR/"
+    }
+  ],
+  "research": {
+    "followers": 77600,
+    "checked_on": "2027-01-02",
+    "no_website_check": "Instagram bio links to WhatsApp channel and Facebook; web search found no standalone website.",
+    "domain_idea": "polianotyre.com",
+    "personal_line": "The long burgundy coat in your recent outfits caught my eye.",
+    "missing": [
+      "opening hours",
+      "map",
+      "delivery fee",
+      "payment",
+      "exchange",
+      "WhatsApp number confirmation"
+    ]
+  }
+}
