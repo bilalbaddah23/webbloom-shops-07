@@ -1,0 +1,164 @@
+{
+  "name": "Ghina’s Boutique",
+  "name_ar": "بوتيك غنى",
+  "sells": "Women’s clothing",
+  "sells_ar": "ملابس نسائية",
+  "look": "clean",
+  "colors": {
+    "main": "#29231d",
+    "background": "#faf8f5"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Everyday outfits and knits",
+  "tagline_ar": "أطقم وكنزات للبس اليومي",
+  "about": "Ghina’s Boutique is a clothing shop in Haret Hreik. Its collection includes knitwear, outfits and jackets.",
+  "about_ar": "بوتيك غنى متجر ألبسة في حارة حريك. تضم التشكيلة كنزات وأطقم وجاكيتات.",
+  "city": "Haret Hreik",
+  "city_ar": "حارة حريك",
+  "address": "Main road, facing Helbawi, next to Queen’s Sleep",
+  "address_ar": "الشارع الرئيسي، مقابل حلباوي، قرب كوينز سليب",
+  "map": "https://goo.gl/maps/bw3drF2iKTxhyJky9",
+  "instagram": "ghina.boutique",
+  "delivery": "Delivery available",
+  "delivery_ar": "التوصيل متاح",
+  "exchange": "Exchange within two days; no refunds",
+  "exchange_ar": "التبديل خلال يومين؛ لا استرداد",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "beige-belted-set",
+      "name": "Beige belted set",
+      "name_ar": "طقم بيج بحزام",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A beige belted top with matching trousers.",
+      "text_ar": "قطعة بيج بحزام مع بنطال مطابق.",
+      "photos": [
+        "photos/beige-belted-set.jpg"
+      ],
+      "post": "https://www.instagram.com/ghina.boutique/reel/DhQpfacRDfF/"
+    },
+    {
+      "id": "dark-trimmed-jacket",
+      "name": "Dark jacket with light trim",
+      "name_ar": "جاكيت داكن بحواف فاتحة",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 38,
+      "price_is_demo": true,
+      "text": "A dark buttoned jacket with light trim.",
+      "text_ar": "جاكيت داكن بأزرار وحواف فاتحة.",
+      "photos": [
+        "photos/dark-trimmed-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/ghina.boutique/reel/Dg-g35NsdnI/"
+    },
+    {
+      "id": "beige-knit-top",
+      "name": "Beige knit top",
+      "name_ar": "كنزة بيج محبوكة",
+      "type": "Knitwear",
+      "type_ar": "كنزات",
+      "price": 25,
+      "price_is_demo": true,
+      "text": "A beige knit top with long sleeves.",
+      "text_ar": "كنزة بيج محبوكة بأكمام طويلة.",
+      "photos": [
+        "photos/beige-knit-top.jpg"
+      ],
+      "post": "https://www.instagram.com/ghina.boutique/reel/DhBPRKrMEo5/"
+    },
+    {
+      "id": "burgundy-knit-set",
+      "name": "Burgundy knit set",
+      "name_ar": "طقم محبوك عنابي",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 35,
+      "price_is_demo": true,
+      "text": "A burgundy top with textured sleeve details.",
+      "text_ar": "قطعة عنابية مع تفاصيل بارزة على الأكمام.",
+      "photos": [
+        "photos/burgundy-knit-set.jpg"
+      ],
+      "post": "https://www.instagram.com/ghina.boutique/reel/Dg-qh6pM6nB/"
+    },
+    {
+      "id": "cream-knit-top",
+      "name": "Cream knit top",
+      "name_ar": "كنزة كريمية محبوكة",
+      "type": "Knitwear",
+      "type_ar": "كنزات",
+      "price": 25,
+      "price_is_demo": true,
+      "text": "A cream knit top with long sleeves.",
+      "text_ar": "كنزة كريمية محبوكة بأكمام طويلة.",
+      "photos": [
+        "photos/cream-knit-top.jpg"
+      ],
+      "post": "https://www.instagram.com/ghina.boutique/reel/DhBJsdAMDVq/"
+    },
+    {
+      "id": "cream-long-top",
+      "name": "Cream long top",
+      "name_ar": "كنزة كريمية طويلة",
+      "type": "Knitwear",
+      "type_ar": "كنزات",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "A cream long-sleeved top with a long cut.",
+      "text_ar": "كنزة كريمية طويلة بأكمام طويلة.",
+      "photos": [
+        "photos/cream-long-top.jpg"
+      ],
+      "post": "https://www.instagram.com/ghina.boutique/reel/DhDpt5QxAWo/"
+    },
+    {
+      "id": "dark-hooded-jacket",
+      "name": "Dark hooded jacket",
+      "name_ar": "جاكيت داكن بغطاء رأس",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A dark hooded jacket worn over a black outfit.",
+      "text_ar": "جاكيت داكن بغطاء رأس فوق طقم أسود.",
+      "photos": [
+        "photos/dark-hooded-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/ghina.boutique/reel/DhD0scgx7s_/"
+    },
+    {
+      "id": "grey-long-dress",
+      "name": "Grey long dress",
+      "name_ar": "فستان رمادي طويل",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 38,
+      "price_is_demo": true,
+      "text": "A grey long-sleeved dress with a long cut.",
+      "text_ar": "فستان رمادي طويل بأكمام طويلة.",
+      "photos": [
+        "photos/grey-long-dress.jpg"
+      ],
+      "post": "https://www.instagram.com/ghina.boutique/reel/DhGcnW_MK8e/"
+    }
+  ],
+  "research": {
+    "followers": 37600,
+    "checked_on": "2027-01-02",
+    "no_website_check": "Instagram bio links to Maps and TikTok; search found no standalone website.",
+    "domain_idea": "ghinasboutique.com",
+    "personal_line": "I liked the beige belted outfit in your recent collection.",
+    "missing": [
+      "phone",
+      "WhatsApp",
+      "opening hours",
+      "delivery fee",
+      "payment"
+    ]
+  }
+}
