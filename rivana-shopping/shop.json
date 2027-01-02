@@ -1,0 +1,177 @@
+{
+  "name": "Rivana Shopping",
+  "name_ar": "ريفانا شوبينغ",
+  "sells": "Homewear and pajamas",
+  "sells_ar": "ملابس منزلية وبيجامات",
+  "look": "clean",
+  "colors": {
+    "main": "#a62f71",
+    "background": "#fff8fb"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Homewear for cozy days",
+  "tagline_ar": "ملابس منزلية لأيام مريحة",
+  "about": "Rivana Shopping offers homewear and pajamas. The shop takes orders for delivery in Lebanon.",
+  "about_ar": "ريفانا شوبينغ تقدم ملابس منزلية وبيجامات. يستقبل المتجر الطلبات للتوصيل في لبنان.",
+  "city": "Beirut",
+  "city_ar": "بيروت",
+  "instagram": "rivana_shopping",
+  "whatsapp": "96176988350",
+  "phone": "+961 76 988 350",
+  "delivery": "Delivery available in Lebanon",
+  "delivery_ar": "التوصيل متاح في لبنان",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "spotted-pajamas",
+      "name": "Spotted pajamas",
+      "name_ar": "بيجاما منقطة",
+      "type": "Pajamas",
+      "type_ar": "بيجامات",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "A spotted pajama set with pink cuffs.",
+      "text_ar": "طقم بيجاما منقط مع أطراف وردية.",
+      "photos": [
+        "photos/spotted-pajamas.jpg"
+      ],
+      "post": "https://www.instagram.com/rivana_shopping/p/Dg8q7zfDAwn/"
+    },
+    {
+      "id": "pink-teddy-pajamas",
+      "name": "Pink teddy pajamas",
+      "name_ar": "بيجاما وردية بنقشة الدببة",
+      "type": "Pajamas",
+      "type_ar": "بيجامات",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "Pink pajamas with teddy and bow prints.",
+      "text_ar": "بيجاما وردية بنقشة الدببة والفيونكات.",
+      "photos": [
+        "photos/pink-teddy-pajamas.jpg"
+      ],
+      "post": "https://www.instagram.com/rivana_shopping/p/Dg8mH_XIJFq/"
+    },
+    {
+      "id": "dark-teddy-pajamas",
+      "name": "Dark teddy pajamas",
+      "name_ar": "بيجاما داكنة بنقشة الدببة",
+      "type": "Pajamas",
+      "type_ar": "بيجامات",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "Dark pajamas with teddy prints and red cuffs.",
+      "text_ar": "بيجاما داكنة بنقشة الدببة وأطراف حمراء.",
+      "photos": [
+        "photos/dark-teddy-pajamas.jpg"
+      ],
+      "post": "https://www.instagram.com/rivana_shopping/p/Dg8l1W9D2QT/"
+    },
+    {
+      "id": "floral-pajamas",
+      "name": "Floral pajamas",
+      "name_ar": "بيجاما مزهرة",
+      "type": "Pajamas",
+      "type_ar": "بيجامات",
+      "price": 28,
+      "price_is_demo": true,
+      "text": "A light pajama set with dark floral prints.",
+      "text_ar": "طقم بيجاما فاتح مع نقشة زهور داكنة.",
+      "photos": [
+        "photos/floral-pajamas.jpg"
+      ],
+      "post": "https://www.instagram.com/rivana_shopping/p/Dg8qJ_0kWCJ/"
+    },
+    {
+      "id": "light-teddy-pajamas",
+      "name": "Light teddy pajamas",
+      "name_ar": "بيجاما فاتحة بنقشة الدببة",
+      "type": "Pajamas",
+      "type_ar": "بيجامات",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "A light pajama set with teddy prints.",
+      "text_ar": "طقم بيجاما فاتح بنقشة الدببة.",
+      "photos": [
+        "photos/light-teddy-pajamas.jpg"
+      ],
+      "post": "https://www.instagram.com/rivana_shopping/p/Dg8txgmiT1E/"
+    },
+    {
+      "id": "pink-patterned-pajamas",
+      "name": "Pink patterned pajamas",
+      "name_ar": "بيجاما وردية منقوشة",
+      "type": "Pajamas",
+      "type_ar": "بيجامات",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "Pink printed pajamas with soft pink cuffs.",
+      "text_ar": "بيجاما وردية منقوشة بأطراف وردية.",
+      "photos": [
+        "photos/pink-patterned-pajamas.jpg"
+      ],
+      "post": "https://www.instagram.com/rivana_shopping/p/Dg8p7Ctlkeu/"
+    },
+    {
+      "id": "cherry-pajamas",
+      "name": "Cherry pajamas",
+      "name_ar": "بيجاما بنقشة الكرز",
+      "type": "Pajamas",
+      "type_ar": "بيجامات",
+      "price": 28,
+      "price_is_demo": true,
+      "text": "A dark cherry top with red printed trousers.",
+      "text_ar": "قطعة داكنة بنقشة الكرز مع بنطال أحمر منقوش.",
+      "photos": [
+        "photos/cherry-pajamas.jpg"
+      ],
+      "post": "https://www.instagram.com/rivana_shopping/p/Dg80yxwmy-z/"
+    },
+    {
+      "id": "black-bow-pajamas",
+      "name": "Black bow pajamas",
+      "name_ar": "بيجاما سوداء بنقشة الفيونكات",
+      "type": "Pajamas",
+      "type_ar": "بيجامات",
+      "price": 28,
+      "price_is_demo": true,
+      "text": "Black pajamas with bow prints and pink trim.",
+      "text_ar": "بيجاما سوداء بنقشة فيونكات وحواف وردية.",
+      "photos": [
+        "photos/black-bow-pajamas.jpg"
+      ],
+      "post": "https://www.instagram.com/rivana_shopping/p/Dg8rjUGjY83/"
+    },
+    {
+      "id": "cream-bow-pajamas",
+      "name": "Cream bow pajamas",
+      "name_ar": "بيجاما كريمية بنقشة الفيونكات",
+      "type": "Pajamas",
+      "type_ar": "بيجامات",
+      "price": 28,
+      "price_is_demo": true,
+      "text": "Cream printed pajamas with pink trim.",
+      "text_ar": "بيجاما كريمية منقوشة بحواف وردية.",
+      "photos": [
+        "photos/cream-bow-pajamas.jpg"
+      ],
+      "post": "https://www.instagram.com/rivana_shopping/p/Dg8s7syDKxn/"
+    }
+  ],
+  "research": {
+    "followers": 90400,
+    "checked_on": "2027-01-02",
+    "no_website_check": "Bio links to TikTok and Facebook; search found no standalone website.",
+    "domain_idea": "rivanahomewear.com",
+    "personal_line": "The spotted pajamas with pink cuffs caught my eye.",
+    "missing": [
+      "street address",
+      "map",
+      "opening hours",
+      "delivery fee",
+      "payment",
+      "exchange"
+    ]
+  }
+}
