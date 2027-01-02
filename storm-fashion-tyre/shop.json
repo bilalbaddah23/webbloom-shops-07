@@ -1,0 +1,178 @@
+{
+  "name": "Storm Fashion Center",
+  "name_ar": "ستورم فاشن سنتر",
+  "sells": "Women’s clothing and bags",
+  "sells_ar": "ملابس وحقائب نسائية",
+  "look": "clean",
+  "colors": {
+    "main": "#29231f",
+    "background": "#faf8f6"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Outfits for every occasion",
+  "tagline_ar": "إطلالات لكل مناسبة",
+  "about": "Storm is a clothing shop in Tyre. Its collection includes dresses, coats and bags.",
+  "about_ar": "ستورم متجر ألبسة في صور. تضم تشكيلته فساتين ومعاطف وحقائب.",
+  "city": "Tyre",
+  "city_ar": "صور",
+  "address": "Center Karaz, Tyre",
+  "address_ar": "سنتر كرز، صور",
+  "instagram": "storm_fashion_tyr",
+  "whatsapp": "96171103665",
+  "phone": "+961 71 103 665",
+  "delivery": "Delivery available across Lebanon",
+  "delivery_ar": "التوصيل متاح إلى جميع المناطق اللبنانية",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "champagne-evening-dress",
+      "name": "Champagne evening dress",
+      "name_ar": "فستان سهرة شامبانيا",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 95,
+      "price_is_demo": true,
+      "text": "A long champagne dress with a patterned top.",
+      "text_ar": "فستان شامبانيا طويل مع جزء علوي منقوش.",
+      "photos": [
+        "photos/champagne-evening-dress.jpg"
+      ],
+      "post": "https://www.instagram.com/storm_fashion_tyr/p/DhgWVlykUBd/"
+    },
+    {
+      "id": "blue-draped-outfit",
+      "name": "Blue draped outfit",
+      "name_ar": "طقم أزرق منسدل",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 65,
+      "price_is_demo": true,
+      "text": "A dark draped top over a blue outfit.",
+      "text_ar": "قطعة داكنة منسدلة فوق طقم أزرق.",
+      "photos": [
+        "photos/blue-draped-outfit.jpg"
+      ],
+      "post": "https://www.instagram.com/storm_fashion_tyr/reel/Dhcwx9NRWLJ/"
+    },
+    {
+      "id": "cream-hooded-coat",
+      "name": "Cream hooded coat",
+      "name_ar": "معطف كريمي بغطاء رأس",
+      "type": "Coats",
+      "type_ar": "معاطف",
+      "price": 75,
+      "price_is_demo": true,
+      "text": "A long cream coat with a hood.",
+      "text_ar": "معطف كريمي طويل مع غطاء رأس.",
+      "photos": [
+        "photos/cream-hooded-coat.jpg"
+      ],
+      "post": "https://www.instagram.com/storm_fashion_tyr/reel/DhlFHu5xZDH/"
+    },
+    {
+      "id": "brown-belted-coat",
+      "name": "Brown belted coat",
+      "name_ar": "معطف بني بحزام",
+      "type": "Coats",
+      "type_ar": "معاطف",
+      "price": 75,
+      "price_is_demo": true,
+      "text": "A long brown coat with a waist belt.",
+      "text_ar": "معطف بني طويل بحزام عند الخصر.",
+      "photos": [
+        "photos/brown-belted-coat.jpg"
+      ],
+      "post": "https://www.instagram.com/storm_fashion_tyr/p/DhkbMxQEfhv/"
+    },
+    {
+      "id": "black-long-dress",
+      "name": "Black long dress",
+      "name_ar": "فستان أسود طويل",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 85,
+      "price_is_demo": true,
+      "text": "A long black dress with long sleeves.",
+      "text_ar": "فستان أسود طويل بأكمام طويلة.",
+      "photos": [
+        "photos/black-long-dress.jpg"
+      ],
+      "post": "https://www.instagram.com/storm_fashion_tyr/reel/DhYubLGRN2P/"
+    },
+    {
+      "id": "silver-clutch",
+      "name": "Silver clutch",
+      "name_ar": "حقيبة يد فضية",
+      "type": "Bags",
+      "type_ar": "حقائب",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "A silver clutch with a clasp.",
+      "text_ar": "حقيبة يد فضية مع قفل.",
+      "photos": [
+        "photos/silver-clutch.jpg"
+      ],
+      "post": "https://www.instagram.com/storm_fashion_tyr/reel/DhkXYQ4xLPC/"
+    },
+    {
+      "id": "dark-long-outfit",
+      "name": "Dark long outfit",
+      "name_ar": "طقم داكن طويل",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 85,
+      "price_is_demo": true,
+      "text": "A dark long outfit with a fitted jacket.",
+      "text_ar": "طقم داكن طويل مع جاكيت محدد.",
+      "photos": [
+        "photos/dark-long-outfit.jpg"
+      ],
+      "post": "https://www.instagram.com/storm_fashion_tyr/reel/DhXaSZCxr0o/"
+    },
+    {
+      "id": "silver-evening-dress",
+      "name": "Silver evening dress",
+      "name_ar": "فستان سهرة فضي",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 110,
+      "price_is_demo": true,
+      "text": "A long silver dress with sheer sleeves.",
+      "text_ar": "فستان فضي طويل بأكمام شفافة.",
+      "photos": [
+        "photos/silver-evening-dress.jpg"
+      ],
+      "post": "https://www.instagram.com/storm_fashion_tyr/p/Dhc3Nj1EZl3/"
+    },
+    {
+      "id": "white-formal-dress",
+      "name": "White formal dress",
+      "name_ar": "فستان رسمي أبيض",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 100,
+      "price_is_demo": true,
+      "text": "A white long-sleeved dress with a full skirt.",
+      "text_ar": "فستان أبيض بأكمام طويلة وتنورة واسعة.",
+      "photos": [
+        "photos/white-formal-dress.jpg"
+      ],
+      "post": "https://www.instagram.com/storm_fashion_tyr/p/DhbC75CERGK/"
+    }
+  ],
+  "research": {
+    "followers": 48800,
+    "checked_on": "2027-01-02",
+    "no_website_check": "Instagram bio links to WhatsApp and Facebook; search found no standalone website.",
+    "domain_idea": "stormtyre.com",
+    "personal_line": "The champagne evening dress in your recent collection caught my eye.",
+    "missing": [
+      "opening hours",
+      "map",
+      "delivery fee",
+      "payment",
+      "exchange"
+    ]
+  }
+}
