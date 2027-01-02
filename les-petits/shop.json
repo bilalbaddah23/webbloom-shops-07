@@ -37,14 +37,14 @@
     },
     {
       "id": "white-paradise-sweatshirt",
-      "name": "White printed sweatshirt",
-      "name_ar": "كنزة بيضاء منقوشة",
+      "name": "White sweatshirt with cat and palm trees",
+      "name_ar": "كنزة بيضاء بنقشة قطة ونخيل",
       "type": "Sweatshirts",
       "type_ar": "كنزات",
       "price": 18,
       "price_is_demo": true,
-      "text": "A white long-sleeved sweatshirt with a front print.",
-      "text_ar": "كنزة بيضاء بأكمام طويلة ونقشة أمامية.",
+      "text": "A white long-sleeved sweatshirt with a print on the front and the back.",
+      "text_ar": "كنزة بيضاء بأكمام طويلة ونقشة من الأمام والخلف.",
       "photos": [
         "photos/white-paradise-sweatshirt.jpg"
       ],
@@ -67,14 +67,14 @@
     },
     {
       "id": "dark-grey-sweatshirt",
-      "name": "Dark grey sweatshirt",
-      "name_ar": "كنزة رمادية داكنة",
+      "name": "Dark grey game sweatshirt",
+      "name_ar": "كنزة رمادية داكنة بنقشة لعبة",
       "type": "Sweatshirts",
       "type_ar": "كنزات",
       "price": 18,
       "price_is_demo": true,
-      "text": "A dark grey long-sleeved printed sweatshirt.",
-      "text_ar": "كنزة رمادية داكنة منقوشة بأكمام طويلة.",
+      "text": "A dark grey long-sleeved sweatshirt with a print on the front and the back.",
+      "text_ar": "كنزة رمادية داكنة بأكمام طويلة ونقشة من الأمام والخلف.",
       "photos": [
         "photos/dark-grey-sweatshirt.jpg"
       ],
@@ -97,14 +97,14 @@
     },
     {
       "id": "white-pink-print-sweatshirt",
-      "name": "White sweatshirt with pink print",
-      "name_ar": "كنزة بيضاء بنقشة وردية",
+      "name": "White sweatshirt with cat and heart",
+      "name_ar": "كنزة بيضاء بنقشة قطة وقلب",
       "type": "Sweatshirts",
       "type_ar": "كنزات",
       "price": 18,
       "price_is_demo": true,
-      "text": "A white sweatshirt with a pink front print.",
-      "text_ar": "كنزة بيضاء مع نقشة وردية أمامية.",
+      "text": "A white long-sleeved sweatshirt with a print on the front and the back.",
+      "text_ar": "كنزة بيضاء بأكمام طويلة ونقشة من الأمام والخلف.",
       "photos": [
         "photos/white-pink-print-sweatshirt.jpg"
       ],
@@ -112,14 +112,14 @@
     },
     {
       "id": "white-graphic-sweatshirt",
-      "name": "White graphic sweatshirt",
-      "name_ar": "كنزة بيضاء برسمة",
+      "name": "White sweatshirt with music print",
+      "name_ar": "كنزة بيضاء بنقشة موسيقية",
       "type": "Sweatshirts",
       "type_ar": "كنزات",
       "price": 18,
       "price_is_demo": true,
-      "text": "A white long-sleeved sweatshirt with a graphic print.",
-      "text_ar": "كنزة بيضاء بأكمام طويلة ورسمة أمامية.",
+      "text": "A white long-sleeved sweatshirt with a print on the front and the back.",
+      "text_ar": "كنزة بيضاء بأكمام طويلة ونقشة من الأمام والخلف.",
       "photos": [
         "photos/white-graphic-sweatshirt.jpg"
       ],
@@ -127,14 +127,14 @@
     },
     {
       "id": "pink-print-sweatshirt",
-      "name": "Pink printed sweatshirt",
-      "name_ar": "كنزة وردية منقوشة",
+      "name": "Pink cartoon sweatshirt",
+      "name_ar": "كنزة وردية برسمة كرتونية",
       "type": "Sweatshirts",
       "type_ar": "كنزات",
       "price": 18,
       "price_is_demo": true,
-      "text": "A pink long-sleeved sweatshirt with a front print.",
-      "text_ar": "كنزة وردية بأكمام طويلة ونقشة أمامية.",
+      "text": "A pink long-sleeved sweatshirt with a character print.",
+      "text_ar": "كنزة وردية بأكمام طويلة ورسمة كرتونية.",
       "photos": [
         "photos/pink-print-sweatshirt.jpg"
       ],

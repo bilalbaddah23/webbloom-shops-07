@@ -20,12 +20,29 @@
   "address_ar": "الشارع الرئيسي، مقابل حلباوي، قرب كوينز سليب",
   "map": "https://goo.gl/maps/bw3drF2iKTxhyJky9",
   "instagram": "ghina.boutique",
+  "whatsapp": "96170945405",
+  "phone": "+961 70 945 405",
   "delivery": "Delivery available",
   "delivery_ar": "التوصيل متاح",
   "exchange": "Exchange within two days; no refunds",
   "exchange_ar": "التبديل خلال يومين؛ لا استرداد",
   "currency": "USD",
   "products": [
+    {
+      "id": "dark-trimmed-jacket",
+      "name": "Dark jacket with light trim",
+      "name_ar": "جاكيت داكن بحواف فاتحة",
+      "type": "Jackets and coats",
+      "type_ar": "جاكيتات ومعاطف",
+      "price": 38,
+      "price_is_demo": true,
+      "text": "A dark buttoned jacket with light trim.",
+      "text_ar": "جاكيت داكن بأزرار وحواف فاتحة.",
+      "photos": [
+        "photos/dark-trimmed-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/ghina.boutique/reel/Dg-g35NsdnI/"
+    },
     {
       "id": "beige-belted-set",
       "name": "Beige belted set",
@@ -40,21 +57,6 @@
         "photos/beige-belted-set.jpg"
       ],
       "post": "https://www.instagram.com/ghina.boutique/reel/DhQpfacRDfF/"
-    },
-    {
-      "id": "dark-trimmed-jacket",
-      "name": "Dark jacket with light trim",
-      "name_ar": "جاكيت داكن بحواف فاتحة",
-      "type": "Jackets",
-      "type_ar": "جاكيتات",
-      "price": 38,
-      "price_is_demo": true,
-      "text": "A dark buttoned jacket with light trim.",
-      "text_ar": "جاكيت داكن بأزرار وحواف فاتحة.",
-      "photos": [
-        "photos/dark-trimmed-jacket.jpg"
-      ],
-      "post": "https://www.instagram.com/ghina.boutique/reel/Dg-g35NsdnI/"
     },
     {
       "id": "beige-knit-top",
@@ -73,14 +75,14 @@
     },
     {
       "id": "burgundy-knit-set",
-      "name": "Burgundy knit set",
-      "name_ar": "طقم محبوك عنابي",
+      "name": "Burgundy set with lace sleeves",
+      "name_ar": "طقم عنابي بأكمام دانتيل",
       "type": "Outfits",
       "type_ar": "أطقم",
       "price": 35,
       "price_is_demo": true,
-      "text": "A burgundy top with textured sleeve details.",
-      "text_ar": "قطعة عنابية مع تفاصيل بارزة على الأكمام.",
+      "text": "A burgundy top with lace on the sleeves and hem.",
+      "text_ar": "قطعة عنابية مع دانتيل على الأكمام والأطراف.",
       "photos": [
         "photos/burgundy-knit-set.jpg"
       ],
@@ -120,8 +122,8 @@
       "id": "dark-hooded-jacket",
       "name": "Dark hooded jacket",
       "name_ar": "جاكيت داكن بغطاء رأس",
-      "type": "Jackets",
-      "type_ar": "جاكيتات",
+      "type": "Jackets and coats",
+      "type_ar": "جاكيتات ومعاطف",
       "price": 40,
       "price_is_demo": true,
       "text": "A dark hooded jacket worn over a black outfit.",
@@ -133,14 +135,14 @@
     },
     {
       "id": "grey-long-dress",
-      "name": "Grey long dress",
-      "name_ar": "فستان رمادي طويل",
-      "type": "Dresses",
-      "type_ar": "فساتين",
-      "price": 38,
+      "name": "Long grey coat with hood",
+      "name_ar": "معطف رمادي طويل بغطاء رأس",
+      "type": "Jackets and coats",
+      "type_ar": "جاكيتات ومعاطف",
+      "price": 45,
       "price_is_demo": true,
-      "text": "A grey long-sleeved dress with a long cut.",
-      "text_ar": "فستان رمادي طويل بأكمام طويلة.",
+      "text": "A long grey coat with a belt and a fur-look hood.",
+      "text_ar": "معطف رمادي طويل بحزام وغطاء رأس بملمس الفرو.",
       "photos": [
         "photos/grey-long-dress.jpg"
       ],
@@ -154,8 +156,6 @@
     "domain_idea": "ghinasboutique.com",
     "personal_line": "I liked the beige belted outfit in your recent collection.",
     "missing": [
-      "phone",
-      "WhatsApp",
       "opening hours",
       "delivery fee",
       "payment"

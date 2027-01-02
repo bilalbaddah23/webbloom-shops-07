@@ -20,18 +20,37 @@
   "address_ar": "سنتر كرز، شارع الحسبة القديمة",
   "map": "https://maps.app.goo.gl/Mp41wJNEvBy9JEKM7",
   "instagram": "srourvipboutique",
+  "whatsapp": "96171192066",
+  "phone": "+961 71 192 066",
+  "delivery": "Delivery available across Lebanon",
+  "delivery_ar": "التوصيل متاح إلى جميع المناطق اللبنانية",
   "currency": "USD",
   "products": [
     {
-      "id": "light-long-coat",
-      "name": "Light long coat",
-      "name_ar": "معطف فاتح طويل",
+      "id": "brown-belted-coat",
+      "name": "Brown belted coat",
+      "name_ar": "معطف بني بحزام",
       "type": "Coats",
       "type_ar": "معاطف",
       "price": 40,
       "price_is_demo": true,
-      "text": "A light long coat with a collar.",
-      "text_ar": "معطف فاتح طويل مع ياقة.",
+      "text": "A long brown coat with a waist belt.",
+      "text_ar": "معطف بني طويل بحزام عند الخصر.",
+      "photos": [
+        "photos/brown-belted-coat.jpg"
+      ],
+      "post": "https://www.instagram.com/srourvipboutique/p/DgdbLdMjf3r/"
+    },
+    {
+      "id": "light-long-coat",
+      "name": "Light grey long coat",
+      "name_ar": "معطف رمادي فاتح طويل",
+      "type": "Coats",
+      "type_ar": "معاطف",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A light grey long coat with buttons and a wide collar.",
+      "text_ar": "معطف رمادي فاتح طويل بأزرار وياقة عريضة.",
       "photos": [
         "photos/light-long-coat.jpg"
       ],
@@ -39,14 +58,14 @@
     },
     {
       "id": "light-jacket-dark-collar",
-      "name": "Light jacket with dark collar",
-      "name_ar": "جاكيت فاتح بياقة داكنة",
+      "name": "Cream fur-look jacket with brown collar",
+      "name_ar": "جاكيت كريمي بملمس الفرو وياقة بنية",
       "type": "Jackets",
       "type_ar": "جاكيتات",
       "price": 35,
       "price_is_demo": true,
-      "text": "A light jacket with a dark textured collar.",
-      "text_ar": "جاكيت فاتح مع ياقة داكنة بملمس واضح.",
+      "text": "A soft cream jacket with a wide brown fur-look collar.",
+      "text_ar": "جاكيت كريمي ناعم بياقة بنية عريضة بملمس الفرو.",
       "photos": [
         "photos/light-jacket-dark-collar.jpg"
       ],
@@ -68,30 +87,15 @@
       "post": "https://www.instagram.com/srourvipboutique/reel/DgYKwfjNGKW/"
     },
     {
-      "id": "brown-belted-coat",
-      "name": "Brown belted coat",
-      "name_ar": "معطف بني بحزام",
-      "type": "Coats",
-      "type_ar": "معاطف",
-      "price": 40,
-      "price_is_demo": true,
-      "text": "A long brown coat with a waist belt.",
-      "text_ar": "معطف بني طويل بحزام عند الخصر.",
-      "photos": [
-        "photos/brown-belted-coat.jpg"
-      ],
-      "post": "https://www.instagram.com/srourvipboutique/p/DgdbLdMjf3r/"
-    },
-    {
       "id": "beige-long-coat",
-      "name": "Beige long coat",
-      "name_ar": "معطف بيج طويل",
+      "name": "Beige coat with brown collar",
+      "name_ar": "معطف بيج بياقة بنية",
       "type": "Coats",
       "type_ar": "معاطف",
       "price": 25,
       "price_is_demo": false,
-      "text": "A beige long coat with a collar.",
-      "text_ar": "معطف بيج طويل مع ياقة.",
+      "text": "A long beige coat with a brown collar and brown cuffs.",
+      "text_ar": "معطف بيج طويل بياقة وأكمام بنية.",
       "photos": [
         "photos/beige-long-coat.jpg"
       ],
@@ -99,14 +103,14 @@
     },
     {
       "id": "black-vest",
-      "name": "Black vest",
-      "name_ar": "صديري أسود",
+      "name": "Black vest with fur-look lining",
+      "name_ar": "صديري أسود ببطانة بملمس الفرو",
       "type": "Jackets",
       "type_ar": "جاكيتات",
       "price": 30,
       "price_is_demo": true,
-      "text": "A black vest with a wide collar.",
-      "text_ar": "صديري أسود بياقة عريضة.",
+      "text": "A black leather-look vest with a wide fur-look collar.",
+      "text_ar": "صديري أسود بملمس الجلد وياقة عريضة بملمس الفرو.",
       "photos": [
         "photos/black-vest.jpg"
       ],
@@ -129,14 +133,14 @@
     },
     {
       "id": "brown-tailored-outfit",
-      "name": "Brown tailored outfit",
-      "name_ar": "طقم بني رسمي",
+      "name": "Brown set with vest",
+      "name_ar": "طقم بني مع صديري",
       "type": "Outfits",
       "type_ar": "أطقم",
       "price": 45,
       "price_is_demo": true,
-      "text": "A brown jacket with matching trousers.",
-      "text_ar": "جاكيت بني مع بنطال مطابق.",
+      "text": "A brown zip vest with matching trousers.",
+      "text_ar": "صديري بني بسحاب مع بنطال مطابق.",
       "photos": [
         "photos/brown-tailored-outfit.jpg"
       ],
@@ -144,14 +148,14 @@
     },
     {
       "id": "black-textured-coat",
-      "name": "Black textured coat",
-      "name_ar": "معطف أسود بملمس واضح",
+      "name": "Black fur-look coat",
+      "name_ar": "معطف أسود بملمس الفرو",
       "type": "Coats",
       "type_ar": "معاطف",
       "price": 45,
       "price_is_demo": true,
-      "text": "A black textured coat with a wide collar.",
-      "text_ar": "معطف أسود بملمس واضح وياقة عريضة.",
+      "text": "A black fur-look coat with a wide collar and a belt.",
+      "text_ar": "معطف أسود بملمس الفرو وياقة عريضة وحزام.",
       "photos": [
         "photos/black-textured-coat.jpg"
       ],
@@ -163,14 +167,12 @@
     "checked_on": "2027-01-02",
     "no_website_check": "Bio links to Maps; search found no standalone website.",
     "domain_idea": "srourvipboutique.com",
-    "personal_line": "The light long coat from your recent collection caught my eye.",
+    "personal_line": "The light grey long coat from your recent collection caught my eye.",
     "missing": [
-      "phone",
-      "WhatsApp",
       "opening hours",
-      "delivery",
       "payment",
-      "exchange"
+      "exchange",
+      "delivery fee"
     ]
   }
 }

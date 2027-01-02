@@ -23,6 +23,66 @@
   "currency": "USD",
   "products": [
     {
+      "id": "pale-blue-formal-dress",
+      "name": "Pale blue formal dress",
+      "name_ar": "فستان رسمي أزرق فاتح",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 110,
+      "price_is_demo": true,
+      "text": "A long pale blue dress covered with small flowers and beads.",
+      "text_ar": "فستان أزرق فاتح طويل مزيّن بورود صغيرة وخرز.",
+      "photos": [
+        "photos/pale-blue-formal-dress.jpg"
+      ],
+      "post": "https://www.instagram.com/hamra_1966/reel/Dfz0eDFxhU0/"
+    },
+    {
+      "id": "burgundy-textured-jacket",
+      "name": "Burgundy cape with fur-look trim",
+      "name_ar": "كاب عنابي بأطراف بملمس الفرو",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 60,
+      "price_is_demo": true,
+      "text": "A burgundy knit cape with soft fur-look trim.",
+      "text_ar": "كاب عنابي محبوك بأطراف ناعمة بملمس الفرو.",
+      "photos": [
+        "photos/burgundy-textured-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/hamra_1966/reel/Dg7S4rltDy5/"
+    },
+    {
+      "id": "white-textured-jacket",
+      "name": "White fur-look jacket",
+      "name_ar": "جاكيت أبيض بملمس الفرو",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 65,
+      "price_is_demo": true,
+      "text": "A white fur-look jacket, here over a black outfit.",
+      "text_ar": "جاكيت أبيض بملمس الفرو، هنا فوق طقم أسود.",
+      "photos": [
+        "photos/white-textured-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/hamra_1966/reel/Dg-J_NxtiJT/"
+    },
+    {
+      "id": "burgundy-evening-dress",
+      "name": "Burgundy evening dress",
+      "name_ar": "فستان سهرة عنابي",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 100,
+      "price_is_demo": true,
+      "text": "A long burgundy dress with draped sleeves.",
+      "text_ar": "فستان عنابي طويل بأكمام منسدلة.",
+      "photos": [
+        "photos/burgundy-evening-dress.jpg"
+      ],
+      "post": "https://www.instagram.com/hamra_1966/reel/DfjOUOVxda_/"
+    },
+    {
       "id": "burgundy-casual-set",
       "name": "Burgundy casual set",
       "name_ar": "طقم عنابي يومي",
@@ -54,14 +114,14 @@
     },
     {
       "id": "dark-textured-jacket",
-      "name": "Dark textured jacket",
-      "name_ar": "جاكيت داكن بملمس واضح",
+      "name": "Brown cape with fur-look trim",
+      "name_ar": "كاب بني بأطراف بملمس الفرو",
       "type": "Jackets",
       "type_ar": "جاكيتات",
       "price": 55,
       "price_is_demo": true,
-      "text": "A dark textured jacket with a collar.",
-      "text_ar": "جاكيت داكن بملمس واضح وياقة.",
+      "text": "A dark brown knit cape with soft fur-look trim.",
+      "text_ar": "كاب بني داكن محبوك بأطراف ناعمة بملمس الفرو.",
       "photos": [
         "photos/dark-textured-jacket.jpg"
       ],
@@ -80,82 +140,23 @@
       "photos": [
         "photos/black-long-sleeved-top.jpg"
       ],
-      "post": "https://www.instagram.com/hamra_1966/reel/Dg7ZVt2t_64/"
-    },
-    {
-      "id": "white-textured-jacket",
-      "name": "White textured jacket",
-      "name_ar": "جاكيت أبيض بملمس واضح",
-      "type": "Jackets",
-      "type_ar": "جاكيتات",
-      "price": 65,
-      "price_is_demo": true,
-      "text": "A white textured jacket worn over a black outfit.",
-      "text_ar": "جاكيت أبيض بملمس واضح فوق طقم أسود.",
-      "photos": [
-        "photos/white-textured-jacket.jpg"
-      ],
-      "post": "https://www.instagram.com/hamra_1966/reel/Dg-J_NxtiJT/"
+      "post": "https://www.instagram.com/hamra_1966/reel/Dg7ZVt2t_64/",
+      "hidden": true
     },
     {
       "id": "green-long-top",
-      "name": "Green long top",
-      "name_ar": "بلوزة خضراء طويلة",
-      "type": "Tops",
-      "type_ar": "بلوزات",
-      "price": 35,
+      "name": "Green set with beaded flowers",
+      "name_ar": "طقم أخضر بورود من الخرز",
+      "type": "Outfits",
+      "type_ar": "أطقم",
+      "price": 40,
       "price_is_demo": true,
-      "text": "A green long-sleeved top with decorative details.",
-      "text_ar": "بلوزة خضراء بأكمام طويلة وتفاصيل مزخرفة.",
+      "text": "A long green top with beaded flowers on the shoulder and matching trousers.",
+      "text_ar": "بلوزة خضراء طويلة مع ورود من الخرز على الكتف وبنطال مطابق.",
       "photos": [
         "photos/green-long-top.jpg"
       ],
       "post": "https://www.instagram.com/hamra_1966/reel/Dg7Qz_wRICP/"
-    },
-    {
-      "id": "burgundy-evening-dress",
-      "name": "Burgundy evening dress",
-      "name_ar": "فستان سهرة عنابي",
-      "type": "Dresses",
-      "type_ar": "فساتين",
-      "price": 100,
-      "price_is_demo": true,
-      "text": "A long burgundy dress with draped sleeves.",
-      "text_ar": "فستان عنابي طويل بأكمام منسدلة.",
-      "photos": [
-        "photos/burgundy-evening-dress.jpg"
-      ],
-      "post": "https://www.instagram.com/hamra_1966/reel/DfjOUOVxda_/"
-    },
-    {
-      "id": "burgundy-textured-jacket",
-      "name": "Burgundy textured jacket",
-      "name_ar": "جاكيت عنابي بملمس واضح",
-      "type": "Jackets",
-      "type_ar": "جاكيتات",
-      "price": 60,
-      "price_is_demo": true,
-      "text": "A burgundy textured jacket with long sleeves.",
-      "text_ar": "جاكيت عنابي بملمس واضح وأكمام طويلة.",
-      "photos": [
-        "photos/burgundy-textured-jacket.jpg"
-      ],
-      "post": "https://www.instagram.com/hamra_1966/reel/Dg7S4rltDy5/"
-    },
-    {
-      "id": "pale-blue-formal-dress",
-      "name": "Pale blue formal dress",
-      "name_ar": "فستان رسمي أزرق فاتح",
-      "type": "Dresses",
-      "type_ar": "فساتين",
-      "price": 110,
-      "price_is_demo": true,
-      "text": "A pale blue long dress with decorative details.",
-      "text_ar": "فستان أزرق فاتح طويل مع تفاصيل مزخرفة.",
-      "photos": [
-        "photos/pale-blue-formal-dress.jpg"
-      ],
-      "post": "https://www.instagram.com/hamra_1966/reel/Dfz0eDFxhU0/"
     }
   ],
   "research": {
@@ -170,7 +171,8 @@
       "delivery",
       "payment",
       "exchange",
-      "logo"
+      "logo",
+      "Black long-sleeved top is hidden: the photo is not clear"
     ]
   }
 }

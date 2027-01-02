@@ -26,6 +26,21 @@
   "currency": "USD",
   "products": [
     {
+      "id": "silver-evening-dress",
+      "name": "Silver evening dress",
+      "name_ar": "فستان سهرة فضي",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 110,
+      "price_is_demo": true,
+      "text": "A long silver dress with sheer sleeves.",
+      "text_ar": "فستان فضي طويل بأكمام شفافة.",
+      "photos": [
+        "photos/silver-evening-dress.jpg"
+      ],
+      "post": "https://www.instagram.com/storm_fashion_tyr/p/Dhc3Nj1EZl3/"
+    },
+    {
       "id": "champagne-evening-dress",
       "name": "Champagne evening dress",
       "name_ar": "فستان سهرة شامبانيا",
@@ -42,14 +57,14 @@
     },
     {
       "id": "blue-draped-outfit",
-      "name": "Blue draped outfit",
-      "name_ar": "طقم أزرق منسدل",
+      "name": "Blue velvet set with sparkling cape",
+      "name_ar": "طقم مخمل أزرق مع كاب لامع",
       "type": "Outfits",
       "type_ar": "أطقم",
       "price": 65,
       "price_is_demo": true,
-      "text": "A dark draped top over a blue outfit.",
-      "text_ar": "قطعة داكنة منسدلة فوق طقم أزرق.",
+      "text": "A sparkling draped cape over a blue velvet set.",
+      "text_ar": "كاب لامع منسدل فوق طقم مخمل أزرق.",
       "photos": [
         "photos/blue-draped-outfit.jpg"
       ],
@@ -87,14 +102,14 @@
     },
     {
       "id": "black-long-dress",
-      "name": "Black long dress",
-      "name_ar": "فستان أسود طويل",
-      "type": "Dresses",
-      "type_ar": "فساتين",
+      "name": "Black velvet jacket and skirt",
+      "name_ar": "جاكيت مخمل أسود مع تنورة",
+      "type": "Outfits",
+      "type_ar": "أطقم",
       "price": 85,
       "price_is_demo": true,
-      "text": "A long black dress with long sleeves.",
-      "text_ar": "فستان أسود طويل بأكمام طويلة.",
+      "text": "A fitted black velvet jacket with lace at the hem and a long matching skirt.",
+      "text_ar": "جاكيت مخمل أسود بأطراف دانتيل مع تنورة طويلة مطابقة.",
       "photos": [
         "photos/black-long-dress.jpg"
       ],
@@ -117,33 +132,18 @@
     },
     {
       "id": "dark-long-outfit",
-      "name": "Dark long outfit",
-      "name_ar": "طقم داكن طويل",
+      "name": "Brown velvet jacket and skirt",
+      "name_ar": "جاكيت مخمل بني مع تنورة",
       "type": "Outfits",
       "type_ar": "أطقم",
       "price": 85,
       "price_is_demo": true,
-      "text": "A dark long outfit with a fitted jacket.",
-      "text_ar": "طقم داكن طويل مع جاكيت محدد.",
+      "text": "A fitted dark brown velvet jacket with a long matching skirt.",
+      "text_ar": "جاكيت مخمل بني داكن محدد مع تنورة طويلة مطابقة.",
       "photos": [
         "photos/dark-long-outfit.jpg"
       ],
       "post": "https://www.instagram.com/storm_fashion_tyr/reel/DhXaSZCxr0o/"
-    },
-    {
-      "id": "silver-evening-dress",
-      "name": "Silver evening dress",
-      "name_ar": "فستان سهرة فضي",
-      "type": "Dresses",
-      "type_ar": "فساتين",
-      "price": 110,
-      "price_is_demo": true,
-      "text": "A long silver dress with sheer sleeves.",
-      "text_ar": "فستان فضي طويل بأكمام شفافة.",
-      "photos": [
-        "photos/silver-evening-dress.jpg"
-      ],
-      "post": "https://www.instagram.com/storm_fashion_tyr/p/Dhc3Nj1EZl3/"
     },
     {
       "id": "white-formal-dress",

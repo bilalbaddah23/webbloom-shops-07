@@ -20,27 +20,12 @@
   "map": "https://maps.app.goo.gl/iNAcVUSjK22ipcRQ7",
   "instagram": "mirou.clothes",
   "phone": "+961 70 760 553",
-  "delivery": "Delivery available across Lebanon",
-  "delivery_ar": "التوصيل متاح إلى جميع المناطق اللبنانية",
+  "delivery": "Delivery available across Lebanon; suits are sold in the shop only",
+  "delivery_ar": "التوصيل متاح إلى جميع المناطق اللبنانية؛ البدلات تُباع داخل المحل فقط",
   "exchange": "Exchange in store only; no refunds",
   "exchange_ar": "التبديل داخل المحل فقط؛ لا استرداد",
   "currency": "USD",
   "products": [
-    {
-      "id": "black-suit",
-      "name": "Black suit",
-      "name_ar": "بدلة سوداء",
-      "type": "Suits",
-      "type_ar": "بدلات",
-      "price": 85,
-      "price_is_demo": true,
-      "text": "A black suit with a white shirt and tie.",
-      "text_ar": "بدلة سوداء مع قميص أبيض وربطة عنق.",
-      "photos": [
-        "photos/black-suit.jpg"
-      ],
-      "post": "https://www.instagram.com/mirou.clothes/reel/DhbY8AXxfJU/"
-    },
     {
       "id": "light-grey-suit",
       "name": "Light grey suit",
@@ -72,21 +57,6 @@
       "post": "https://www.instagram.com/mirou.clothes/reel/Dhd40n_RQnD/"
     },
     {
-      "id": "black-zip-jacket",
-      "name": "Black zip jacket",
-      "name_ar": "جاكيت أسود بسحاب",
-      "type": "Jackets",
-      "type_ar": "جاكيتات",
-      "price": 40,
-      "price_is_demo": true,
-      "text": "A black zip-front jacket with long sleeves.",
-      "text_ar": "جاكيت أسود بسحاب أمامي وأكمام طويلة.",
-      "photos": [
-        "photos/black-zip-jacket.jpg"
-      ],
-      "post": "https://www.instagram.com/mirou.clothes/reel/DhP-pKsx1C0/"
-    },
-    {
       "id": "black-long-coat",
       "name": "Black long coat",
       "name_ar": "معطف أسود طويل",
@@ -100,6 +70,36 @@
         "photos/black-long-coat.jpg"
       ],
       "post": "https://www.instagram.com/mirou.clothes/reel/DhL9IN_RUHb/"
+    },
+    {
+      "id": "black-zip-jacket",
+      "name": "Black biker jacket",
+      "name_ar": "جاكيت بايكر أسود",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A black leather-look jacket with zips.",
+      "text_ar": "جاكيت أسود بملمس الجلد مع سحّابات.",
+      "photos": [
+        "photos/black-zip-jacket.jpg"
+      ],
+      "post": "https://www.instagram.com/mirou.clothes/reel/DhP-pKsx1C0/"
+    },
+    {
+      "id": "black-suit",
+      "name": "Black suit",
+      "name_ar": "بدلة سوداء",
+      "type": "Suits",
+      "type_ar": "بدلات",
+      "price": 85,
+      "price_is_demo": true,
+      "text": "A black suit with a white shirt and tie.",
+      "text_ar": "بدلة سوداء مع قميص أبيض وربطة عنق.",
+      "photos": [
+        "photos/black-suit.jpg"
+      ],
+      "post": "https://www.instagram.com/mirou.clothes/reel/DhbY8AXxfJU/"
     },
     {
       "id": "patterned-jacket",
@@ -133,14 +133,14 @@
     },
     {
       "id": "folded-knitwear",
-      "name": "Folded knitwear",
-      "name_ar": "كنزات مطوية",
-      "type": "Knitwear",
+      "name": "Sweatshirts in several colours",
+      "name_ar": "كنزات بعدة ألوان",
+      "type": "Sweatshirts",
       "type_ar": "كنزات",
       "price": 25,
       "price_is_demo": true,
-      "text": "Folded knitwear in several shades.",
-      "text_ar": "كنزات مطوية بعدة ألوان.",
+      "text": "Sweatshirts in grey, blue, navy, cream and black.",
+      "text_ar": "كنزات بالرمادي والأزرق والكحلي والكريمي والأسود.",
       "photos": [
         "photos/folded-knitwear.jpg"
       ],
@@ -159,7 +159,8 @@
       "photos": [
         "photos/white-sneakers.jpg"
       ],
-      "post": "https://www.instagram.com/mirou.clothes/reel/DhjKs0gRwPA/"
+      "post": "https://www.instagram.com/mirou.clothes/reel/DhjKs0gRwPA/",
+      "hidden": true
     }
   ],
   "research": {
@@ -173,7 +174,8 @@
       "delivery fee",
       "payment",
       "WhatsApp number confirmation",
-      "logo"
+      "logo",
+      "White sneakers is hidden: the shoes have the name of a famous brand on them"
     ]
   }
 }

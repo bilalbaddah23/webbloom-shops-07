@@ -19,6 +19,7 @@
   "address": "El-Housh, facing Karaz Center",
   "address_ar": "الحوش، مقابل سنتر كرز",
   "instagram": "_poliano",
+  "whatsapp": "96170503020",
   "phone": "+961 70 503 020",
   "delivery": "Doorstep delivery available",
   "delivery_ar": "التوصيل إلى باب المنزل متاح",
@@ -26,14 +27,14 @@
   "products": [
     {
       "id": "olive-layered-outfit",
-      "name": "Olive layered outfit",
-      "name_ar": "طقم بطبقات زيتونية",
-      "type": "Outfits",
-      "type_ar": "أطقم",
-      "price": 35,
+      "name": "Olive jacket with fur-look collar",
+      "name_ar": "جاكيت زيتوني بياقة بملمس الفرو",
+      "type": "Outerwear",
+      "type_ar": "ملابس خارجية",
+      "price": 38,
       "price_is_demo": true,
-      "text": "Olive outer layer over a dark outfit.",
-      "text_ar": "قطعة خارجية زيتونية فوق طقم داكن.",
+      "text": "An olive patterned jacket with a wide brown fur-look collar.",
+      "text_ar": "جاكيت زيتوني منقوش بياقة بنية عريضة بملمس الفرو.",
       "photos": [
         "photos/olive-layered-outfit.jpg"
       ],
@@ -41,14 +42,14 @@
     },
     {
       "id": "patterned-belted-vest",
-      "name": "Patterned belted vest",
-      "name_ar": "صديري منقوش مع حزام",
+      "name": "Striped fur-look vest with belt",
+      "name_ar": "صديري مخطط بملمس الفرو مع حزام",
       "type": "Outerwear",
       "type_ar": "ملابس خارجية",
       "price": 35,
       "price_is_demo": true,
-      "text": "A patterned vest with a dark waist belt.",
-      "text_ar": "صديري منقوش مع حزام داكن عند الخصر.",
+      "text": "A striped fur-look vest with a dark belt at the waist.",
+      "text_ar": "صديري مخطط بملمس الفرو مع حزام داكن عند الخصر.",
       "photos": [
         "photos/patterned-belted-vest.jpg"
       ],
@@ -71,14 +72,14 @@
     },
     {
       "id": "floral-top",
-      "name": "Floral top",
-      "name_ar": "بلوزة مزهرة",
-      "type": "Tops",
-      "type_ar": "بلوزات",
-      "price": 22,
+      "name": "Floral jacket with fur-look collar",
+      "name_ar": "جاكيت مزهّر بياقة بملمس الفرو",
+      "type": "Outerwear",
+      "type_ar": "ملابس خارجية",
+      "price": 38,
       "price_is_demo": true,
-      "text": "A light floral top with long sleeves.",
-      "text_ar": "بلوزة فاتحة مزهرة بأكمام طويلة.",
+      "text": "A light floral jacket with a burgundy fur-look collar and cuffs.",
+      "text_ar": "جاكيت فاتح مزهّر بياقة وأكمام عنابية بملمس الفرو.",
       "photos": [
         "photos/floral-top.jpg"
       ],
@@ -101,14 +102,14 @@
     },
     {
       "id": "burgundy-tracksuit",
-      "name": "Burgundy tracksuit",
-      "name_ar": "طقم رياضي عنابي",
+      "name": "Burgundy set with vest",
+      "name_ar": "طقم عنابي مع صديري",
       "type": "Outfits",
       "type_ar": "أطقم",
       "price": 32,
       "price_is_demo": true,
-      "text": "A burgundy hooded top with matching trousers.",
-      "text_ar": "كنزة عنابية بغطاء رأس مع بنطال مطابق.",
+      "text": "A burgundy top with a vest and matching trousers.",
+      "text_ar": "كنزة عنابية مع صديري وبنطال مطابق.",
       "photos": [
         "photos/burgundy-tracksuit.jpg"
       ],
@@ -137,8 +138,8 @@
       "type_ar": "ملابس خارجية",
       "price": 40,
       "price_is_demo": true,
-      "text": "A grey textured coat with a waist belt.",
-      "text_ar": "معطف رمادي بملمس واضح وحزام عند الخصر.",
+      "text": "A soft grey coat with a belt at the waist.",
+      "text_ar": "معطف رمادي ناعم بحزام عند الخصر.",
       "photos": [
         "photos/grey-belted-coat.jpg"
       ],
@@ -146,14 +147,14 @@
     },
     {
       "id": "brown-textured-jacket",
-      "name": "Brown textured jacket",
-      "name_ar": "جاكيت بني بملمس واضح",
+      "name": "Brown fur-look jacket",
+      "name_ar": "جاكيت بني بملمس الفرو",
       "type": "Outerwear",
       "type_ar": "ملابس خارجية",
       "price": 40,
       "price_is_demo": true,
-      "text": "A brown textured jacket with long sleeves.",
-      "text_ar": "جاكيت بني بملمس واضح وأكمام طويلة.",
+      "text": "A short brown fur-look jacket with long sleeves.",
+      "text_ar": "جاكيت بني قصير بملمس الفرو وأكمام طويلة.",
       "photos": [
         "photos/brown-textured-jacket.jpg"
       ],
@@ -171,8 +172,7 @@
       "map",
       "delivery fee",
       "payment",
-      "exchange",
-      "WhatsApp number confirmation"
+      "exchange"
     ]
   }
 }
